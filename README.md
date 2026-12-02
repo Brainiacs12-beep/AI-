@@ -30,22 +30,32 @@ relationship with one or more input features (e.g., modeling growth curves).
 ## Common Supervised Learning Algorithms:
 ➔ Linear Regression: A linear model that predicts a continuous output based on a linear
 combination of input features.
+
 ➔ Logistic Regression: A linear model that predicts the probability of a binary outcome.
+
 ➔ Support Vector Machines (SVM): A powerful algorithm that finds the optimal hyperplane to
 separate data into different classes.
+
 ➔ Decision Trees: A tree-like structure that uses a series of decisions to classify or predict data.
+
 ➔ Random Forests: An ensemble method that combines multiple decision trees to improve
 accuracy and reduce overfitting.
+
 ➔ K-Nearest Neighbors (KNN): A non-parametric algorithm that classifies or predicts data based
 on the majority class or average value of its k nearest neighbors.
+
 ➔ Neural Networks: Complex models inspired by the structure of the human brain, capable of
 learning highly non-linear relationships between inputs and outputs.
 
 ## Applications of Supervised Learning:
 ➔ Image Recognition: Identifying objects in images (e.g., faces, cars, animals).
+
 ➔ Spam Detection: Classifying emails as spam or not spam.
+
 ➔ Medical Diagnosis: Predicting the likelihood of a disease based on patient symptoms.
+
 ➔ Credit Risk Assessment: Predicting the likelihood of a borrower defaulting on a loan.
+
 ➔ Sentiment Analysis: Determining the sentiment (positive, negative, or neutral) of text.
 
 2. Unsupervised Learning :
@@ -53,8 +63,10 @@ Unsupervised learning is a machine learning paradigm where an algorithm learns f
 
 ## Key Characteristics:
 ➔ Unlabeled Data: The training data consists of input features without corresponding target labels.
+
 ➔ Pattern Discovery: The algorithm aims to identify patterns, structures, and relationships within
 the data.
+
 ➔ No Feedback: The algorithm does not receive explicit feedback on its performance.
 
 ## Types of Unsupervised Learning Tasks:
@@ -80,10 +92,14 @@ data.
 ## Applications of Unsupervised Learning:
 ➔ Customer Segmentation: Grouping customers into segments based on their purchasing
 behavior.
+
 ➔ Anomaly Detection: Identifying unusual data points that deviate from the norm.
+
 ➔ Recommendation Systems: Recommending products or services to users based on their past
 behavior.
+
 ➔ Image Compression: Reducing the size of images while preserving important information.
+
 ➔ Topic Modeling: Discovering the main topics discussed in a collection of documents.
 
 3. Reinforcement Learning:
@@ -129,11 +145,14 @@ the Q-value function.
 1. Data Augmentation
 Increasing the size of the training dataset by generating new data from
 existing samples.
-2. Hyperparameter Tuning
+
+3. Hyperparameter Tuning
 Adjusting model parameters to achieve optimal performance.
-3. Feature Engineering
+
+5. Feature Engineering
 Selecting, modifying, and transforming input features to improve model accuracy.
-4. Ensemble Methods
+
+7. Ensemble Methods
 Combining multiple models to enhance overall predictive performance.
 
 # Some key concepts
@@ -143,14 +162,17 @@ At its core, a neural network is a computational model inspired by the structure
 brain. It consists of interconnected nodes, called neurons or perceptrons, organized in layers. These
 layers process information through weighted connections, enabling the network to learn complex patterns
 from data.
+
 # ---Layers:
 
 Neurons are organized into layers within a neural network. The most common types of layers are:
 ➔ Input Layer: Receives the initial data. The number of neurons in this layer corresponds to the
 number of features in the input data.
+
 ➔ Hidden Layers: Intermediate layers between the input and output layers. These layers perform
 complex transformations on the data. A neural network can have multiple hidden layers, and the
 number of neurons in each hidden layer is a hyperparameter that can be tuned.
+
 ➔ Output Layer: Produces the final output of the network. The number of neurons in this layer
 depends on the task.
 
@@ -195,3 +217,22 @@ data point or a small batch of data at a time.
 An adaptive optimization algorithm that combines the benefits of AdaGrad
 and RMSProp, and is widely used in deep learning due to its efficiency
 and robustness.
+
+# Convolutional Neural Networks (CNNs)
+CNNs are a type of neural network specifically designed for processing data with a grid-like topology,
+such as images. They use convolutional layers to extract features from the input data.
+
+# Recurrent Neural Networks (RNNs)
+RNNs are a type of neural network designed for processing sequential data, such as text or time series.
+They have a recurrent connection that allows them to maintain a hidden state that captures information
+about the past.
+
+# real life example
+Siri / Alexa – Voice Command Understanding
+Siri and Alexa use AI to understand voice commands and perform tasks.
+--How it Works:
+1. Speech Recognition: Spoken words are converted to text.
+2. Natural Language Processing (NLP): AI understands the meaning of the command.
+3. Task Execution: The assistant performs the requested task.
+4. Machine Learning: The assistant learns from user interactions.
+5. Contextual Understanding: The assistant understands context and follow-up questions.
