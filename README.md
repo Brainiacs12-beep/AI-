@@ -144,3 +144,25 @@ depends on the task.
 --Feedforward Networks
 The most basic type of neural network is a feedforward network, where information flows in one direction,
 from the input layer through the hidden layers to the output layer.
+
+//Deep Learning: Going Deeper
+Deep learning is a subfield of machine learning that utilizes neural networks with multiple layers (deep
+neural networks) to analyze data and solve complex problems. The "deep" in deep learning refers to the
+depth of the network, i.e., the number of hidden layers.
+Backpropagation
+Backpropagation is the algorithm used to train neural networks. It involves calculating the gradient of the
+loss function with respect to the network's weights and biases and then updating these parameters to
+minimize the loss.
+
+1. Forward Pass: The input data is fed forward through the network to produce an output.
+2. Loss Calculation: The loss function measures the difference between the network's output and
+the true target values.
+3. Backward Pass: The gradient of the loss function is calculated with respect to each weight and
+bias in the network, starting from the output layer and working backward. This is done using the
+chain rule of calculus.
+4. Parameter Update: The weights and biases are updated using an optimization algorithm, such as
+gradient descent, to minimize the loss.
+
+Optimization Algorithms
+Optimization algorithms are used to update the weights and biases of a neural network during training.
+Some common optimization algorithms include:
