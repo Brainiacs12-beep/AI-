@@ -113,3 +113,34 @@ function based on the action that the agent actually takes.
 ➔ Deep Q-Networks (DQN): A variant of Q-learning that uses deep neural networks to approximate
 the Q-value function.
 ➔ Policy Gradient Methods: Algorithms that directly optimize the policy function.
+
+//Ways to improve an AI model:
+
+1. Data Augmentation
+Increasing the size of the training dataset by generating new data from
+existing samples.
+2. Hyperparameter Tuning
+Adjusting model parameters to achieve optimal performance.
+3. Feature Engineering
+Selecting, modifying, and transforming input features to improve model accuracy.
+4. Ensemble Methods
+Combining multiple models to enhance overall predictive performance.
+
+// Some key concepts
+Neural Networks: The Foundation
+At its core, a neural network is a computational model inspired by the structure and function of the human
+brain. It consists of interconnected nodes, called neurons or perceptrons, organized in layers. These
+layers process information through weighted connections, enabling the network to learn complex patterns
+from data.
+---Layers:
+Neurons are organized into layers within a neural network. The most common types of layers are:
+➔ Input Layer: Receives the initial data. The number of neurons in this layer corresponds to the
+number of features in the input data.
+➔ Hidden Layers: Intermediate layers between the input and output layers. These layers perform
+complex transformations on the data. A neural network can have multiple hidden layers, and the
+number of neurons in each hidden layer is a hyperparameter that can be tuned.
+➔ Output Layer: Produces the final output of the network. The number of neurons in this layer
+depends on the task.
+--Feedforward Networks
+The most basic type of neural network is a feedforward network, where information flows in one direction,
+from the input layer through the hidden layers to the output layer.
