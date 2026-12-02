@@ -1,0 +1,86 @@
+For a computer, an image is essentially a large matrix of numbers. 
+# Pixels to Patterns
+The first step in computer vision is to transform the raw pixel data into more meaningful representations.
+This involves identifying basic visual features such as edges, corners, and textures.
+
+➔ Edge Detection: Edges are boundaries between objects or regions in an image, and they provide important cues about the shape and structure of the scene. Edge detection algorithms
+look for sharp changes in pixel intensity, indicating the presence of an edge. Common edge detection techniques include the Sobel operator, the Canny edge detector, and Laplacian of
+Gaussian.
+
+➔ Feature Extraction: Beyond edges, computer vision algorithms can extract more complex features that capture specific patterns or characteristics of an image. These features can be
+based on color, texture, or shape. For example, Scale-Invariant Feature Transform (SIFT) and  Histogram of Oriented Gradients (HOG) are popular feature extraction techniques that are robust
+to changes in scale, rotation, and illumination.
+
+➔ Convolutional Neural Networks (CNNs)
+
+## Image classification
+is the task of assigning a label to an entire image, indicating the category or class to which it belongs. For example, an image classification system might be trained to distinguish between
+images of cats, dogs, and birds.
+Train-----Classify----Output
+
+## Object Detection
+Object detection goes beyond image classification by not only identifying the objects present in an image but also locating their positions within the image. This involves drawing bounding boxes around each
+object of interest.
+
+➔ Region Proposal: Object detection algorithms often start by generating a set of candidate
+regions that might contain objects. These regions can be generated using techniques such as
+selective search or region proposal networks (RPNs).
+
+➔ Object Classification and Localization: Each candidate region is then classified to determine
+whether it contains an object of interest. If an object is detected, the algorithm refines the
+bounding box to accurately enclose the object.
+
+➔ Object Detection Models: Popular object detection models include Faster R-CNN, YOLO (You
+Only Look Once), and SSD (Single Shot MultiBox Detector). These models use CNNs to extract
+features from the image and then apply specialized layers to predict the class and location of
+objects.
+
+## Facial Recognition
+Facial recognition is a specific type of object detection that focuses on identifying or verifying individuals based on their facial features.
+
+➔ Face Detection: The first step in facial recognition is to detect faces in an image or video. This
+can be done using algorithms such as the Viola-Jones face detector or CNN-based face
+detectors.
+
+➔ Feature Extraction: Once a face is detected, the algorithm extracts distinctive features from the facial region. These features can be based on the shape and position of facial landmarks such as
+eyes, nose, and mouth. Deep learning models, such as FaceNet, can learn highly discriminative facial embeddings that capture the unique characteristics of each individual's face.
+
+➔ Matching: The extracted facial features are then compared to a database of known faces. If a match is found, the individual is identified. Facial recognition systems can also be used for
+verification, where the system compares the facial features of a person to a claimed identity to determine whether they match.
+
+1) Laplacian of Gaussian (LoG)--
+It’s a method to detect edges (outlines) in an image.
+
+2) Region Proposal Networks (RPNs)--
+They help AI find where objects might be in an image.
+
+3) Semantic Segmentation--
+It’s when AI colours every pixel in an image based on what it belongs to (e.g., road, car, tree,
+person).
+
+## Applications
+1. Facial recognition technique
+2. video survillence
+3. Drone based monitoring
+
+## What is Computer Vision?
+Computer vision is a field of artificial intelligence (AI) that enables computers and systems to "see" and interpret visual information from the world around them. It's essentially about giving machines the ability
+to understand and make decisions based on images and videos. computer vision aims to extract meaningful information from those pixels. It involves developing algorithms and models that can identify objects, recognize patterns, and
+understand the context within an image or video.
+
+------ The typical computer vision process involves the following steps:
+1. Image Acquisition: Capturing an image or video using a camera or other sensor.
+
+2. Image Preprocessing: Cleaning and enhancing the image to improve its quality.
+
+3. Feature Extraction: Identifying and extracting relevant features from the image.
+
+4. Model Training: Training a machine learning model on a dataset of labeled images.
+
+5. Object Detection/Classification/Segmentation: Using the trained model to identify objects,
+classify images, or segment images.
+
+6. Interpretation: Interpreting the results and making decisions based on the visual information.
+
+
+
