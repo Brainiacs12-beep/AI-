@@ -166,3 +166,15 @@ gradient descent, to minimize the loss.
 Optimization Algorithms
 Optimization algorithms are used to update the weights and biases of a neural network during training.
 Some common optimization algorithms include:
+
+1. Gradient Descent:  A basic optimization algorithm that updates model parameters in the
+direction of the negative gradient of the loss function.
+
+2. Stochastic Gradient Descent (SGD)
+An extension of gradient descent that updates parameters using a single
+data point or a small batch of data at a time.
+
+3. Adam (Adaptive Moment Estimation)
+An adaptive optimization algorithm that combines the benefits of AdaGrad
+and RMSProp, and is widely used in deep learning due to its efficiency
+and robustness.
