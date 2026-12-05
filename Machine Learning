@@ -29,10 +29,19 @@ There are 3 types of labelling:
 ● Episode: A complete sequence of steps from start to end.
 
 //Building Block of Machine Learning
-1. Numpy - library for numerical computing in python
-2. Pandas - data manipulation and anlytics library
+1. Numpy - library for numerical computing in python (provide n dimensional array to store and operates on numerical data)
+2. Pandas - data manipulation and anlytics library( data cleaning, transformation, analysis)
 3. Matplotlib - creating visualization
 4. Seaborn - Statistical graphics
 5. Scikit - image processing
 6. NLTK & Spacy - NLP library
+
+// Data visualization 
+1. Histograms - visualize rhe disreibution of a single numeric variable
+2. Scatterplot - visuaize the relationship between 2 numerical variables.
+3. boxplot - Visualize the distribution and outliers of a single numerical variable, display median, ange and quartile.
+4. Barchart - compare values across different categories.
+
+//Steps
+data collection ----> feature abstracttion----> model selection---->model training---->model deployment
 
