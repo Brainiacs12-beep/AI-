@@ -1,0 +1,38 @@
+Teaching computers to learn explicitly without programming - Machine Learning
+input---->output<---->learn---->input
+
+//Key concepts of Machine learning
+1. Data   2. Model      3. Training      4. Prediction
+
+...Data can be images, texts, numbers, etc
+Model is method or algorithm used to recognize patterns.
+----->eg. Teachable machine
+...Now dataset is divided into training and testing parts:
+Training- models learn from data. its data on which model is trained.
+testing - used to identify pattern
+..Prediction done
+
+//Types
+1. Supervised learning
+2. Unsupervised learning
+3. Reinforcement learning
+
+There are 3 types of labelling:
+1. Manual labelling           2. Automated labelling            3. Crowdsourcing( Distributing labeling tasks to a large grp of people typically via online platforms)
+
+//Reinforecement learning Core Concepts
+● Agent: The decision-maker (e.g., a robot, a game player)
+● Environment: The world in which the agent operates
+● Action: A move the agent can make
+● Reward: Feedback given after an action (positive or negative)
+● Policy: A strategy the agent follows to decide actions
+● Episode: A complete sequence of steps from start to end.
+
+//Building Block of Machine Learning
+1. Numpy - library for numerical computing in python
+2. Pandas - data manipulation and anlytics library
+3. Matplotlib - creating visualization
+4. Seaborn - Statistical graphics
+5. Scikit - image processing
+6. NLTK & Spacy - NLP library
+
