@@ -1,0 +1,65 @@
+Deep Learning (DL)
+--is a subfield of Machine Learning (ML) and Artificial Intelligence (AI) that uses artificial neural networks with multiple layers to learn from large amounts of data.
+---It is inspired by the working of the human brain. Deep learning enables computers to automatically learn patterns, features, and relationships from data without being explicitly programmed for every task.
+
+//Example:
+- Face recognition in smartphones.
+- Voice assistants like Siri and Google Assistant.
+- Self-driving cars.
+- Language translation.
+- Medical image analysis.
+
+1. Artificial Intelligence (AI): Makes machines capable of performing tasks that normally require human intelligence.
+2. Machine Learning (ML): A subset of AI that allows machines to learn from data and improve their performance.
+3. Deep Learning (DL): A subset of ML that uses multi-layered neural networks to learn complex patterns.
+
+
+//3. How Does Deep Learning Work?
+Working steps:
+1. Input Layer: Receives input data such as images, text or audio.
+2. Hidden Layers: Process the input and identify important features and patterns.
+3. Weights and Biases: Help the network learn and adjust its predictions.
+4. Output Layer: Produces the final result or prediction.
+5. Learning Process: The network compares its prediction with the actual answer and adjusts its parameters to reduce errors.
+
+
+//4. Features of Deep Learning
+1. Automatic Feature Extraction: Automatically identifies important features from data.
+2. Multiple Layers: Uses multiple neural network layers for learning.
+3. Large Data Handling: Can process large amounts of structured and unstructured data.
+4. High Accuracy: Can achieve high accuracy in complex tasks when trained properly.
+5. Self-Learning: Improves its predictions through training.
+6. Hardware Support: Uses GPUs and specialized processors for faster computation.
+
+//5. Applications of Deep Learning
+
+Healthcare	Disease detection
+Education	Intelligent tutoring systems
+Banking	Fraud detection
+Transportation	Self-driving vehicles
+Entertainment	Movie recommendations
+Security	Face recognition
+NLP	Chatbots and language translation
+Agriculture	Crop disease detection
+
+//6. Advantages of Deep Learning
+- Automatically extracts features from raw data.
+- Handles complex problems efficiently.
+- Provides accurate results with sufficient quality data.
+- Supports image, audio and text processing.
+- Improves performance with suitable training data and resources.
+
+//7. Disadvantages of Deep Learning
+- Requires large amounts of training data.
+- Needs high computational power.
+- Training can be time-consuming.
+- Difficult to interpret the decision-making process.
+- Requires proper tuning of parameters.
+
+//8. Difference
+Machine Learning	                                       Deep Learning
+Uses various learning algorithms.             	Uses multi-layer neural networks.
+Feature extraction is often manual.	            Features are learned automatically.
+Can work with smaller datasets.	                Generally benefits from large datasets.
+Requires comparatively less computing power.	   Usually requires more computing power.
+Training is generally faster.	                        Training can take longer.
