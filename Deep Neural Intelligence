@@ -63,3 +63,59 @@ Feature extraction is often manual.	            Features are learned automatical
 Can work with smaller datasets.	                Generally benefits from large datasets.
 Requires comparatively less computing power.	   Usually requires more computing power.
 Training is generally faster.	                        Training can take longer.
+
+//How mahcine sees
+---Images is represented as a grid of pixels. Each pixel has single value typically from 2 to 255 range. combining this we get a matrix of numbers and this is how machine understands the images.
+28 * 28 RGB image is represented as 28 * 28 * 3 tensor i.e. 3-dimensional array.
+---Image is preprocessed to enhance the quality and prepare feature extraction. i.e. resizing, noise reduction, contrast enhancement, grayscale converison. 
+RGB(0,0,0)---->Black
+RGB(255, 255, 255)----> White
+---Feature extraction
+Based on deep learning and CNN.
+---Classification
+Assign image to necesdsary class or labels.Common traditional classifier are : SVMs, KNN, Decision tree)
+---output
+
+//At the heart of deep learning lies the process of training neural networks. This process involves
+two key steps: forward propagation and backpropagation.
+
+Forward Propagation:
+
+Forward propagation is the “prediction step.”
+Forward propagation is the process of sending input data through the network to get an
+output, moving from the input layer to the output layer.
+
+Backward propagation "Learning step" is the process of sending the error, calculated after the forward pass, back
+through the network to adjust its internal parameters (weights and biases) to minimize that error.
+After the network makes a guess:
+1. It checks how wrong the guess was (error).
+2. The error moves backward through the network.
+3. Each neuron adjusts its weights slightly to reduce future mistakes
+
+//Activation Functions
+Activation functions are crucial components of neural networks that introduce non-linearity into
+the output of a neuron. Activation functions enable the network to learn complex, non-linear relationships in the data, making them essential for tackling real-world
+problems.
+Examples: ReLU, Sigmoid, Tanh, Softmax
+
+//Loss Function
+A loss function, also known as a cost function, quantifies the difference between the model's
+predictions and the actual target values. The goal of training is to minimize this loss function,
+effectively making the model's predictions as close as possible to the true value.
+
+//Optimizer
+An optimizer is an algorithm that updates the weights and biases of the neural network based
+on the gradients calculated during backpropagation. The optimizer's goal is to find the set of
+weights and biases that minimize the loss function.
+Examples: Gradient Descent, Adam, RMSProp
+
+//Overfitting vs Underfitting
+Overfitting occurs when the model learns the training data too well, including the noise and
+irrelevant details. This results in a model that performs well on the training data but poorly on
+unseen data (validation or test data). An overfit model has high variance and low bias.
+
+nderfitting occurs when the model is too simple to capture the underlying patterns in the data.
+This results in a model that performs poorly on both the training data and unseen data. An
+underfit model has high bias and low variance.
+
+
