@@ -1,0 +1,94 @@
+---Generative AI refers to a type of artificial intelligence that can create new content such as text, images,
+audio, or code based on the data it has been trained on. Unlike traditional AI systems that analyze or
+classify data, generative AI produces something new.
+----Applications 
+Some common tools include:
+● Chat-based assistants for answering questions and writing content
+● AI image generators that create visuals from text prompts
+● Tools that compose music or generate voice narration
+● Auto-complete features in emails and messaging apps
+
+---Prompt
+A prompt is the input or instruction that you give to an AI system to generate a response. It acts as a
+guide that tells the AI what kind of output you expect. The quality of the AI’s output depends heavily on the quality of the prompt
+
+---Introduction to Prompt Engineering
+Prompt Engineering is the practice of designing and refining prompts to get the best possible output from
+AI systems.
+It involves:
+● Choosing the right words
+● Providing context
+● Defining the format of the response
+● Iterating and improving prompts based on results
+Prompt engineering is becoming an essential skill in working with AI tools effectively.
+
+---Types of Prompts
+Different types of prompts can be used based on the task:
+● Informational prompts (asking for explanations)
+● Creative prompts (stories, ideas, poems)
+● Instruction-based prompts (step-by-step tasks)
+● Role-based prompts (assigning a role to AI)
+
+---Key Concepts:
+● Training Data: Information used to train the AI
+● Tokens: Small pieces of text processed by AI
+● Prediction: AI predicts the most likely next output
+● Context Awareness: AI considers previous input while responding
+AI does not “think” like humans—it predicts based on patterns.
+
+---Limitations and Risks
+● May generate incorrect or misleading information
+● Can reflect biases from training data
+● Lacks real understanding or emotions
+● Outputs depend heavily on prompt quality
+
+---Types of Prompt Structures:
+-> Role-Based Prompting:
+Assigning a role helps AI respond with context and perspective.
+Example:
+● “Act as a teacher and explain photosynthesis”
+● “Act as a career advisor and suggest interview tips”
+
+-> Instruction-Based Prompting:
+Clear and direct instructions specifying the task.
+Example:
+● “List 5 benefits of exercise in bullet points”
+
+-> Context-Based Prompting:
+Providing background information before asking the task.
+Example:
+● “I am preparing for placements. Suggest 3 ways to improve communication skills”
+
+----How to Create Better Prompts:
+● Add context (Who is it for?)
+● Define output (format, length)
+● Specify purpose (why you need it)
+● Refine and iterate
+
+---Controlling Tone, Format, and Length
+-->Tone Control:
+● Formal
+● Casual
+● Professional
+● Creative
+Example:
+“Write a formal email requesting leave”
+“Explain AI in a fun and engaging way”
+
+-->Format Control:
+● Bullet points
+● Paragraph
+● Table
+● Step-by-step guide
+Example:
+“List advantages of online learning in bullet points”
+
+-->Length Control:
+● Specify word or line limits
+Example:
+“Explain blockchain in 100 words”
+“Summarize in 3 points”
+
+-------Hallucinations occur when AI generates information that appears correct but is actually false or fabricated
+
+
