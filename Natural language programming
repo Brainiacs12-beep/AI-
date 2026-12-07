@@ -1,0 +1,115 @@
+Natural Language Processing (NLP) is a branch of AI that deals with the interaction between
+computers and human (natural) languages. The primary goal of NLP is to enable machines to
+read, interpret, understand, and generate human language in a way that is both meaningful
+and useful.
+
+//Key concepts
+1. Text
+Human language in its raw form — such as a paragraph, tweet, voice command, or email.
+2. Corpus
+A large and structured set of texts used to train and test NLP models. For example, a corpus
+could consist of Wikipedia articles, news headlines, or customer service chat logs.
+3. Token
+A token is a single unit of text. In most NLP tasks, this usually refers to a word or punctuation
+mark extracted from a sentence.
+4. Tokenization
+The process of splitting text into tokens. This is one of the earliest and most essential steps in
+NLP.
+5. Stop Words
+Commonly used words that usually do not contribute much meaning and are often removed
+during preprocessing. Examples include “and,” “the,” “is,” “of,” etc.
+6. Lemmatization / Stemming
+● Stemming: Reducing a word to its base form by removing suffixes.
+Example: “running” → “run”
+● Lemmatization: Uses vocabulary and grammar to return the base or dictionary form of a
+word.
+7. Vectorization
+Converting words or sentences into numerical formats that machine learning algorithms can
+process. This includes Bag-of-Words (BoW), TF-IDF, and word embeddings like Word2Ve
+
+// Applications
+1. Chatbots
+2. GMail Autocomplete
+3. Voice assistants
+4. Translation
+5. Sentiment analysis
+
+//Benefits
+● Automates repetitive tasks (e.g., customer queries, data tagging)
+● Improves user experience with personalization
+● Enables real-time language translation and transcription.
+
+//Challenges
+● Ambiguity: “He saw her duck” — animal or action?
+● Sarcasm & irony: Difficult to detect in plain text
+● Code-switching: Users mixing multiple languages
+● Bias: Models may learn and replicate social or cultural biases
+
+//Toola and Libraries in NLP
+
+Tool/Library                                                  Use Case
+NLTK                                           Educational toolkit for NLP basics
+spaCy                                      Industrial-strength NLP library in Python
+Hugging Face                                Pretrained transformer models (e.g., BERT,GPT)
+TextBlob                                    Easy sentiment analysis and textprocessing
+Teachable Machine                                  Hands-on tool to train basic models usingexamples
+
+-----In the context of natural language processing (NLP), sentiment analysis is a core application
+that determines the emotional tone behind a body of text. Deep learning and machine learning
+tools have made this task accessible even to non-programmers through intuitive APIs and
+online tools like MonkeyLearn.
+
+### **Approaches to Sentiment Analysis**
+
+1\. **Lexicon-Based Approach:** Uses a predefined dictionary of words with sentiment scores (positive or negative) to identify the sentiment of text. It is simple but cannot handle sarcasm or context effectively.
+
+2\. **Machine Learning Approach:** Trains ML models using labeled text data to identify sentiment patterns. It can be more accurate but requires a large labeled dataset.
+
+3\. **Deep Learning Approach:** Uses deep neural networks to understand complex text patterns and predict sentiment. It provides high accuracy but requires large datasets and more computational power.
+
+
+## **Python Libraries for Sentiment Analysis**
+
+1\. **Scikit-learn:** Used to build sentiment classification models using algorithms like Naive Bayes, SVM and Logistic Regression.
+
+2\. **NLTK:** Provides NLP tools like tokenization, stemming and VADER for sentiment analysis.
+
+3\. **TextBlob:** A simple library used for sentiment analysis, part-of-speech tagging and other NLP tasks.
+
+4\. **Hugging Face Transformers:** Uses pre-trained models like BERT and RoBERTa for accurate sentiment analysis.
+
+
+##  Sentiment Analysis with Scikit-learn**
+
+Scikit-learn helps build sentiment classifiers using machine learning algorithms.
+
+**Main steps:**
+
+1. **Data Preparation:** Collect and organize labeled text data (positive, negative or neutral).
+2. **Feature Extraction:** Convert text into numerical form so that ML models can process it.
+Common techniques:** Bag of Words (BoW) and TF-IDF.
+3. Model Training:
+Train the model using extracted features and sentiment labels.
+ Common models:
+- **Naive Bayes:** Uses probability based on Bayes' theorem.
+- **SVM:** Finds the best boundary to separate different sentiment classes.
+- **Logistic Regression:** Predicts the probability of sentiment classes.
+
+4. Model Evaluation:
+Test the trained model using evaluation metrics:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+
+##Sentiment Analysis with Hugging Face Transformers**
+Hugging Face uses pre-trained transformer models for sentiment analysis.
+
+**Main steps:**
+
+1. **Load Model:** Load a pre-trained model from Hugging Face.
+2. **Tokenization:** Convert text into tokens that the model can understand.
+3. **Inference:** Pass tokens through the model to predict sentiment.
+4. **Post-processing:** Convert predictions into labels like Positive, Negative or Neutral.
+
+
