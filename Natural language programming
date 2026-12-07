@@ -112,4 +112,23 @@ Hugging Face uses pre-trained transformer models for sentiment analysis.
 3. **Inference:** Pass tokens through the model to predict sentiment.
 4. **Post-processing:** Convert predictions into labels like Positive, Negative or Neutral.
 
+//Key Deep Learning Architectures
+Several deep learning architectures have emerged, each tailored for specific tasks:
+● Convolutional Neural Networks (CNNs): Primarily used for image and video processing.
+CNNs use convolutional layers to automatically learn spatial hierarchies of features.
+● Recurrent Neural Networks (RNNs): Designed for sequential data, such as text and time
+series. RNNs have feedback connections that allow them to maintain a "memory" of past
+inputs.
+● Long Short-Term Memory (LSTM) Networks: A type of RNN that addresses the
+vanishing gradient problem, allowing them to learn long-range dependencies in
+sequential data.
+● Generative Adversarial Networks (GANs): Consist of two networks, a generator and a
+discriminator, that compete against each other. GANs are used for generating realistic
+images, videos, and other types of data.
+● Transformers: A more recent architecture that has revolutionized natural language
+processing. Transformers use self-attention mechanisms to weigh the importance of
+different parts of the input sequence.
+
+
+
 
